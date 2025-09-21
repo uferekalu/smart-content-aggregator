@@ -5,6 +5,7 @@ const ArticleSchema = new Schema({
   content: { type: String, required: true },
   author: { type: String, required: true },
   summary: { type: String },
+  tags: [{ type: String }],
   createdAt: { type: Date, default: Date.now },
 });
 
